@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -30 610 830" width="380" height="517">
+  <!-- Buildings -->
+  <g fill="#e6d9b8">
+    <path d="M48 765 V500 L55 480 L62 520 H76 L84 510 L92 520 H108 L115 480 L122 520 H140 L150 510 L160 520 H177 L184 472 L192 520 H200 L210 510 L222 516 V405 L235 360 L245 452 H258 V432 L268 424 L278 432 L290 422 L301 432 V452 H312 L324 360 L334 405 V540 L352 552 L364 540 L375 505 L382 578 H396 L404 542 L412 578 H448 V328 H440 V205 H450 V165 L472 140 V60 L484 45 L503 -25 L520 45 L531 60 V140 L554 165 V205 H568 V328 H561 V592 H570 V765 Z"/>
+    <rect x="10" y="762" width="586" height="27"/>
+  </g>
+  <!-- Tower details -->
+  <g fill="#0f213c">
+    <rect x="483" y="90" width="37" height="28"/>
+    <rect x="470" y="182" width="70" height="24"/>
+    <circle cx="504" cy="259" r="36"/>
+  </g>
+  <path d="M504 236 V259 L519 268" fill="none" stroke="#e6d9b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Windows -->
+  <g fill="#96968a">
+    <path d="M470 332h16v68h-16z M497 332h16v68h-16z M524 332h16v68h-16z"/>
+    <path d="M470 430h16v62h-16z M497 430h16v62h-16z M524 430h16v62h-16z"/>
+    <path d="M470 520h16v60h-16z M497 520h16v60h-16z M524 520h16v60h-16z"/>
+    <path d="M260 512h31v46h-31z M260 590h31v50h-31z M260 669h31v50h-31z"/>
+    <path d="M74 590h29v50h-29z M139 590h31v50h-31z M190 590h30v50h-30z"/>
+    <path d="M74 669h29v50h-29z M139 669h31v50h-31z M190 669h30v50h-30z"/>
+  </g>
+</svg>
