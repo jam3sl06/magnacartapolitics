@@ -227,9 +227,24 @@ h2 {
     color: #ffffff;
 }
 
+.page {
+    padding: 64px 100px;
+}
+
+.page h1 {
+    color: #0f213c;
+    margin-top: 0;
+}
+
+.page p {
+    max-width: 640px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
 @media (max-width: 800px) {
 
-header, footer, .mission, .featured, .join, .promise {
+header, footer, .mission, .featured, .join, .promise, .page {
         padding-left: 20px;
         padding-right: 20px;
     }
